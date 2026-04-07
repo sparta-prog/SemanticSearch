@@ -1,0 +1,15 @@
+# Core dependencies
+sentence-transformers==2.2.2
+numpy==1.24.3
+scikit-learn==1.3.0
+
+# Export utilities
+python-docx==0.8.11
+
+# Optional: for faster processing
+# torch==2.0.1  # Uncomment if you have GPU
+
+# Development dependencies (optional)
+# jupyter==1.0.0
+# matplotlib==3.7.1
+# pandas==2.0.3

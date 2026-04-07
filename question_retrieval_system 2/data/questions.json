@@ -1,0 +1,9 @@
+[
+    {
+        "id": 1,
+        "text": "Sample question - Replace this with your actual questions",
+        "intent": "environmental_compliance",
+        "category": "general",
+        "tags": ["sample"]
+    }
+]

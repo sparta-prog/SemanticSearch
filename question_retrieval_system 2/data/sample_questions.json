@@ -1,0 +1,142 @@
+[
+    {
+        "id": 1,
+        "text": "What are the emission standards for industrial facilities?",
+        "intent": "environmental_compliance",
+        "category": "air_quality",
+        "tags": ["emissions", "industrial", "standards"]
+    },
+    {
+        "id": 2,
+        "text": "How do I obtain a water discharge permit?",
+        "intent": "environmental_compliance",
+        "category": "water_quality",
+        "tags": ["permits", "water", "discharge"]
+    },
+    {
+        "id": 3,
+        "text": "What is the penalty for non-compliance with waste disposal regulations?",
+        "intent": "environmental_compliance",
+        "category": "waste_management",
+        "tags": ["penalties", "waste", "regulations"]
+    },
+    {
+        "id": 4,
+        "text": "What are the air quality monitoring requirements?",
+        "intent": "environmental_compliance",
+        "category": "air_quality",
+        "tags": ["monitoring", "air quality", "requirements"]
+    },
+    {
+        "id": 5,
+        "text": "How often must I submit environmental compliance reports?",
+        "intent": "environmental_compliance",
+        "category": "reporting",
+        "tags": ["reporting", "compliance", "frequency"]
+    },
+    {
+        "id": 6,
+        "text": "What are the requirements for hazardous waste storage?",
+        "intent": "environmental_compliance",
+        "category": "waste_management",
+        "tags": ["hazardous", "storage", "waste"]
+    },
+    {
+        "id": 7,
+        "text": "How do I conduct an environmental impact assessment?",
+        "intent": "environmental_compliance",
+        "category": "assessment",
+        "tags": ["impact assessment", "environmental", "procedures"]
+    },
+    {
+        "id": 8,
+        "text": "What are the noise pollution limits for industrial areas?",
+        "intent": "environmental_compliance",
+        "category": "noise_pollution",
+        "tags": ["noise", "limits", "industrial"]
+    },
+    {
+        "id": 9,
+        "text": "How do I dispose of chemical waste properly?",
+        "intent": "environmental_compliance",
+        "category": "waste_management",
+        "tags": ["chemical", "disposal", "waste"]
+    },
+    {
+        "id": 10,
+        "text": "What documentation is required for environmental audits?",
+        "intent": "environmental_compliance",
+        "category": "auditing",
+        "tags": ["documentation", "audits", "requirements"]
+    },
+    {
+        "id": 11,
+        "text": "What are the water quality testing standards?",
+        "intent": "environmental_compliance",
+        "category": "water_quality",
+        "tags": ["testing", "standards", "water"]
+    },
+    {
+        "id": 12,
+        "text": "How do I report an environmental incident?",
+        "intent": "environmental_compliance",
+        "category": "incident_reporting",
+        "tags": ["incidents", "reporting", "procedures"]
+    },
+    {
+        "id": 13,
+        "text": "What are the requirements for soil contamination remediation?",
+        "intent": "environmental_compliance",
+        "category": "soil_contamination",
+        "tags": ["soil", "remediation", "contamination"]
+    },
+    {
+        "id": 14,
+        "text": "How do I obtain an environmental operating license?",
+        "intent": "environmental_compliance",
+        "category": "licensing",
+        "tags": ["licensing", "operating", "permits"]
+    },
+    {
+        "id": 15,
+        "text": "What are the emission limits for volatile organic compounds?",
+        "intent": "environmental_compliance",
+        "category": "air_quality",
+        "tags": ["VOC", "emissions", "limits"]
+    },
+    {
+        "id": 16,
+        "text": "How do I manage electronic waste disposal?",
+        "intent": "environmental_compliance",
+        "category": "waste_management",
+        "tags": ["e-waste", "disposal", "electronics"]
+    },
+    {
+        "id": 17,
+        "text": "What are the requirements for wastewater treatment?",
+        "intent": "environmental_compliance",
+        "category": "water_quality",
+        "tags": ["wastewater", "treatment", "requirements"]
+    },
+    {
+        "id": 18,
+        "text": "How do I conduct environmental employee training?",
+        "intent": "environmental_compliance",
+        "category": "training",
+        "tags": ["training", "employees", "compliance"]
+    },
+    {
+        "id": 19,
+        "text": "What are the greenhouse gas reporting requirements?",
+        "intent": "environmental_compliance",
+        "category": "reporting",
+        "tags": ["greenhouse gas", "reporting", "emissions"]
+    },
+    {
+        "id": 20,
+        "text": "How do I implement an environmental management system?",
+        "intent": "environmental_compliance",
+        "category": "management_systems",
+        "tags": ["EMS", "implementation", "management"]
+    }
+]
